@@ -1,13 +1,10 @@
 # Research areas. The first three also appear on the home page.
 - title: "Terahertz imaging of painting layers"
   when: "Current, CNRS, Metz"
-  summary: "Seeing the layers hidden beneath the surface of a painting, as doctoral candidate DC1 in the MSCA network UNVEIL."
+  summary: "Seeing the layers hidden beneath the surface of a multilayered object, as doctoral candidate DC1 in the MSCA network UNVEIL."
   points:
     - "Terahertz measurements and signal processing to improve depth and lateral resolution."
-    - "Reconstruction of multilayer structures in paintings."
-    - "Funded by the European Union through the Marie Skłodowska-Curie Actions, project 101226363."
-  link: "https://unveil-dn.eu/offerings/#dc1"
-  link_text: "Project page"
+    - "Reconstruction of multilayer structures."
 - title: "Self-supervised MRI reconstruction"
   when: "2026, IISc"
   summary: "Learning to reconstruct 3D MRI without fully sampled ground truth."
