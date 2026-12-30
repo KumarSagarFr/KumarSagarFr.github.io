@@ -8,7 +8,7 @@ photo: ""
 
 # Each line that starts with "- " is one paragraph.
 about:
-  - "I am a Marie Skłodowska-Curie Actions (MSCA) doctoral student at CNRS, in the Georgia Tech–CNRS laboratory in Metz, France. In the UNVEIL doctoral network I work on terahertz imaging of painting layers: measurements and signal processing that reveal what lies beneath the surface of an artwork."
+  - "I am a Marie Skłodowska-Curie Actions (MSCA) doctoral student at CNRS, in the Georgia Tech–CNRS laboratory in Metz, France. In the UNVEIL doctoral network I work on terahertz imaging for multilayered object: measurements and signal processing that reveal what lies beneath the surface of an object."
   - "Before this I was a Research Fellow at the Robert Bosch Centre for Cyber-Physical Systems, IISc Bangalore, where I studied self-supervised learning for 3D MRI reconstruction and the part that optimization and regularization play in making it robust."
   - "My M.Tech (Research) at IISc, advised by Dr. Kunal Narayan Chaudhury, was on hyperspectral image fusion with implicit regularization. I have also worked on electrical impedance tomography for lung imaging at IIT Roorkee and on multilevel optimization for power grid security at IISc."
   - "Before moving to imaging I worked on wireless communication and antennas at NIT Silchar, and as a patent analyst in 5G and WLAN."
