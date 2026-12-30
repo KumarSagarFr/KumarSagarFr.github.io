@@ -1,0 +1,4 @@
+<li><h3>{{ include.pub.title | escape }}</h3>
+<p>{{ include.pub.authors | escape | replace: "S. Kumar", "<b>S. Kumar</b>" }}</p>
+<p><i>{{ include.pub.venue | escape }}</i>, {{ include.pub.year }}{% if include.pub.rank %} <span class="soft">({{ include.pub.rank | escape }})</span>{% endif %}</p>
+<p class="links">{% if include.pub.paper %}<a href="{{ include.pub.paper | escape }}">Paper</a>{% endif %}{% if include.pub.code %} <a href="{{ include.pub.code | escape }}">Code</a>{% endif %}</p></li>

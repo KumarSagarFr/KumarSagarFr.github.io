@@ -22,15 +22,7 @@ layout: default
 <section class="band two">
   <div class="about"><h2>About</h2>{% if p.photo != "" %}<img class="photo" src="{{ p.photo }}" alt="Portrait of {{ p.name | escape }}">{% endif %}
   {% for t in p.about %}<p>{{ t | escape }}</p>{% endfor %}</div>
-  <div><h2>News</h2><dl class="news">{% for n in site.data.news %}<dt>{{ n.date | escape }}</dt><dd>{{ n.text | escape }}</dd>{% endfor %}</dl></div>
-</section>
-<section class="band tint"><h2>Research</h2>
-  <div class="three">{% for r in site.data.research limit: 3 %}<div><h3>{{ r.title | escape }}</h3><p>{{ r.summary | escape }}</p></div>{% endfor %}</div>
-  <p><a href="research.html">More about my research</a></p>
-</section>
-<section class="band"><h2>Selected publications</h2>
-  <ol class="pubs">{% for b in site.data.publications %}{% if b.selected %}{% include publication.html pub=b %}{% endif %}{% endfor %}</ol>
-  <p><a href="publications.html">All publications</a></p>
+  <div><h2>News</h2><dl class="news">{% for n in site.data.news limit: 3 %}<dt>{{ n.date | escape }}</dt><dd>{{ n.text | escape }}</dd>{% endfor %}</dl></div>
 </section>
 <script>
 {

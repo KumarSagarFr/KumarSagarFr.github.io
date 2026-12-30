@@ -1,0 +1,11 @@
+# Smaller projects. "link" and "link_text" are optional.
+- title: "ECG signal extraction using weighted ℓ1 minimization"
+  where: "IISc Bengaluru"
+  date: "Apr 2022"
+  text: "An optimization-based ECG recovery algorithm using sparse regularization and signal-dependent weights. Solving a weighted ℓ1 problem improves robustness under noisy measurements."
+  link: "https://drive.google.com/file/d/1xfFkiq1ACXiGLnMUlJEU96Ab2TsCFhkB/view?usp=sharing"
+  link_text: "Report"
+- title: "4G wireless network planning for urban deployment"
+  where: "NIT Silchar"
+  date: "Apr 2020"
+  text: "A city-scale LTE network design covering population density, coverage constraints and traffic demand, with link-budget analysis and optimized base-station placement."

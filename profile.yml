@@ -1,0 +1,19 @@
+# Your name, introduction and links.
+name: "Sagar Kumar"
+role: "MSCA Doctoral Student, CNRS and Georgia Tech–CNRS, Metz"
+tagline: "I work on inverse problems in imaging: recovering accurate images from incomplete, noisy measurements, with algorithms whose behaviour can be analysed."
+
+# To show a photo: upload photo.jpg to the assets folder, then write "assets/photo.jpg" here.
+photo: ""
+
+# Each line that starts with "- " is one paragraph.
+about:
+  - "I am a Marie Skłodowska-Curie Actions (MSCA) doctoral student at CNRS, in the Georgia Tech–CNRS laboratory in Metz, France. In the UNVEIL doctoral network I work on terahertz imaging of painting layers."
+  - "Previously I worked on MRI reconstruction and hyperspectral image fusion at IISc Bangalore, and on electrical impedance tomography at IIT Roorkee."
+
+email: "sagar.kumar.skj@gmail.com"
+location: "Metz, France"
+cv: "assets/Sagar_Kumar_CV.pdf"
+scholar: "https://scholar.google.com/citations?hl=en&user=p3Ki1hgAAAAJ&view_op=list_works&sortby=pubdate"
+github: "https://github.com/sagarkr1729"
+linkedin: "https://www.linkedin.com/in/sagar-kumar-582082148/"

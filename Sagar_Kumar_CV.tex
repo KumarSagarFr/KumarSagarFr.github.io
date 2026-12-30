@@ -1,0 +1,136 @@
+% Compile with pdfLaTeX, for example on overleaf.com.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=2.1cm]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks,urlcolor=blue!80!black,pdftitle={Sagar Kumar - CV},pdfauthor={Sagar Kumar}]{hyperref}
+\pagestyle{empty}\setlength{\parindent}{0pt}\raggedbottom
+\newcommand{\cvsection}[1]{\par\vspace{11pt}\pagebreak[2]{\large\bfseries\MakeUppercase{#1}}\par\nopagebreak\vspace{-7pt}\rule{\linewidth}{0.4pt}\par\nopagebreak\vspace{3pt}}
+\newcommand{\entry}[2]{\par\vspace{5pt}\pagebreak[1]\begin{minipage}[t]{0.77\linewidth}\raggedright\textbf{#1}\end{minipage}\hfill\textit{#2}\par\nopagebreak}
+\newenvironment{points}{\begin{list}{\textbullet}{\setlength{\leftmargin}{14pt}\setlength{\itemsep}{0pt}\setlength{\parsep}{1pt}\setlength{\topsep}{2pt}}}{\end{list}}
+\newcommand{\paper}[3]{\par\vspace{6pt}\begin{minipage}{\linewidth}\raggedright\textbf{#1}\\#2\\#3\end{minipage}\par}
+\newcommand{\me}{\textbf{S. Kumar}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Sagar Kumar}\\[6pt]
+\href{mailto:sagar.kumar.skj@gmail.com}{sagar.kumar.skj@gmail.com} \quad Metz, France\\[2pt]
+\href{https://www.linkedin.com/in/sagar-kumar-582082148/}{LinkedIn} \quad
+\href{https://scholar.google.com/citations?hl=en&user=p3Ki1hgAAAAJ&view_op=list_works&sortby=pubdate}{Google Scholar} \quad
+\href{https://github.com/sagarkr1729}{GitHub}
+\end{center}
+
+\cvsection{Education}
+\entry{CNRS, Georgia Tech--CNRS, Metz, France}{2026 -- Present}
+Doctoral studies, Marie Sk\l{}odowska-Curie Actions (MSCA) Doctoral Network UNVEIL (DC1)\\
+Project: Terahertz imaging of painting layers \href{https://unveil-dn.eu/offerings/\#dc1}{[Project page]}
+\entry{Indian Institute of Science (IISc), Bangalore, India}{Jan 2022 -- Dec 2025}
+M.Tech (Research), Electrical Engineering [Oral Defence Passed] \hfill \textbf{CGPA: 7.5/10}\\
+Thesis: Hyperspectral Image Fusion with Implicit Regularization \href{https://etd.iisc.ac.in/handle/2005/8476}{[PDF]}\\
+Advisor: \href{https://sites.google.com/site/kunalnchaudhury/home}{Dr. Kunal Narayan Chaudhury}
+\entry{National Institute of Technology (NIT), Silchar, India}{Aug 2019 -- Jun 2021}
+M.Tech, Communication and Signal Processing \hfill \textbf{CGPA: 9.68/10}\\
+Thesis: Performance Analysis of Wireless Powered UAV-enabled Communication over Mixed LoS and NLoS Channel \href{https://drive.google.com/file/d/1avFnmtBp6189jptFDUPlx8AfkWXqvLZn/view?usp=sharing}{[PDF]}\\
+Advisor: \href{https://ec.nits.ac.in/faculties/wasim-arift}{Dr. Wasim Arif}
+\entry{Ambedkar Institute of Advanced Communication Technologies \& Research (AIACTR), New Delhi, India}{Aug 2015 -- Jun 2019}
+B.Tech, Electronics and Communication Engineering \hfill \textbf{CGPA: 9.04/10}\\
+Thesis: Design of a Rectenna System for Wireless Energy Harvesting at 2.45 GHz\\
+Advisor: \href{https://www.nsut.ac.in/en/node/1440}{Dr. Sajeev Kumar}
+
+\cvsection{Work Experience}
+\entry{MSCA Doctoral Student (DC1) -- Terahertz Imaging of Painting Layers}{2026 -- Present}
+CNRS, Georgia Tech--CNRS, Metz, France\\
+UNVEIL, Marie Sk\l{}odowska-Curie Actions Doctoral Network
+\begin{points}
+\item Developing terahertz measurements and signal processing to improve depth and lateral resolution.
+\item Reconstructing the multilayer structure of paintings, including information that is invisible from the surface.
+\end{points}
+\entry{Research Fellow -- Magnetic Resonance Imaging}{2026}
+Indian Institute of Science (IISc), India\\
+Robert Bosch Centre for Cyber-Physical Systems
+\begin{points}
+\item Formulated self-supervised learning (SSL) approaches for 3D MRI reconstruction.
+\item Analyzed SSL formulations for 3D MRI, and evaluated their impact on downstream tasks such as segmentation and classification.
+\item Studied the role of optimization and regularization in improving robustness and generalization in MRI reconstruction.
+\item Explored theoretical aspects of MRI inverse problems, including blind reconstruction and model uncertainties.
+\end{points}
+\entry{Project Scientist I -- Electrical Impedance Tomography (EIT)}{Dec 2025 -- Feb 2026}
+Indian Institute of Technology Roorkee, India\\
+Divyadrishti Imaging Laboratory, Department of Physics
+\begin{points}
+\item Contributed to an ICMR-funded project (with AIIMS Rishikesh) on clinically deployable lung imaging.
+\item Designed an end-to-end EIT system for real-time lung monitoring using multi-electrode current injection and boundary measurements.
+\item Developed finite-element forward models and regularized iterative reconstruction algorithms for nonlinear conductivity inverse problems.
+\item Studied noise sensitivity, model mismatch, and stability of reconstructions under experimental perturbations.
+\item Performed calibration and validation using experimental lung imaging data.
+\end{points}
+\entry{Research Associate -- Multilevel Optimization for Power Grid Security}{Aug 2025 -- Nov 2025}
+Indian Institute of Science (IISc), India\\
+Department of Electrical Engineering
+\begin{points}
+\item Designed bilevel and trilevel optimization frameworks for power grid security under adversarial attack--defense settings.
+\end{points}
+\entry{Patent Analyst -- Wireless Communication Technologies}{Jun 2021 -- Dec 2021}
+Dolcera Pvt. Ltd., Hyderabad, India
+\begin{points}
+\item Conducted patent landscape analysis in 5G, WLAN, and wireless systems to identify trends, risks, and innovation gaps.
+\item Prepared technical reports and mapped patents to IEEE and 3GPP standards in collaboration with the WLAN team.
+\end{points}
+
+\cvsection{Publications}
+\textbf{Journal Articles}
+\paper{HyDeFuse: Provably Convergent Algorithms for Hyperspectral--Multispectral Image Fusion}{\textit{Inverse Problems}, 2025 (Q1, Impact Factor: 2.1) \href{https://iopscience.iop.org/article/10.1088/1361-6420/ae33e8/pdf}{[Paper]}\href{https://github.com/sagarkr1729/Contractive-Hyperspectral-Fusion}{[Code]}}{\me, V. S. Unni, K. N. Chaudhury}
+\paper{Dual-Circular Slotted Low-Profile Ultrawideband Textile MIMO Antenna with Ground Slot Stub for Sub-6G, ISM, and IoT Applications}{\textit{Optical and Quantum Electronics}, 2024 (Q2, Impact Factor: 4.0) \href{https://link.springer.com/content/pdf/10.1007/s11082-024-07695-8.pdf}{[Paper]}}{A. B. Dey, \me, S. Modak, S. Debnath, W. Arif}
+\paper{Wireless-Powered UAV-Enabled Communications Over Mixed LoS/NLoS Channels}{\textit{Wireless Personal Communications}, 2023 (Q2, Impact Factor: 2.2) \href{https://link.springer.com/content/pdf/10.1007/s11277-023-10281-y.pdf}{[Paper]}}{\me, D. S. Gurjar, H. H. Nguyen, W. Arif}
+\paper{Elastomeric Textile Substrates for Compact, Low-Profile AMC-Based Antennas}{\textit{IEEE Internet of Things Journal}, 2022 (Q1, Impact Factor: 8.9) \href{https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9944877}{[Paper]}}{A. B. Dey, \me, W. Arif, J. Anguera}
+\par\vspace{8pt}\textbf{Conference Proceedings}
+\paper{Machine Learning-Assisted Microwave Probing System for Comprehensive Human Tibial Fracture Detection}{\textit{IEEE CONECCT}, 2024 \href{https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10677237}{[Paper]}}{R. Mondal, A. B. Dey, W. Arif, \me}
+
+\cvsection{Teaching Experience}
+\entry{Signal Processing in Practice (Laboratory Course)}{Jan 2024 -- Apr 2024}
+Indian Institute of Science (IISc), Bangalore
+\begin{points}
+\item Taught total variation regularization and optimization-based signal recovery.
+\item Explained proximal gradient and iterative reconstruction algorithms.
+\end{points}
+\entry{Digital Electronics, Analog Electronics}{Jan 2021 -- Apr 2021}
+NIT Silchar
+\begin{points}
+\item Taught fundamental digital circuit concepts, including logic gates, flip-flops, and registers.
+\item Taught fundamental analog circuit concepts, focused on different types of diodes and various rectifier circuit designs. Also explained the working of BJT, MOSFET, and CMOS.
+\end{points}
+
+\cvsection{Research Projects}
+\entry{ECG Signal Extraction using Weighted $\ell_1$ Minimization \textmd{(IISc Bengaluru)}}{Apr 2022}
+Designed an optimization-based ECG recovery algorithm using sparse regularization and signal-dependent weighting strategies. Formulated and solved a weighted $\ell_1$ minimization problem to improve reconstruction robustness under noisy measurements. \href{https://drive.google.com/file/d/1xfFkiq1ACXiGLnMUlJEU96Ab2TsCFhkB/view?usp=sharing}{[Report]}
+\entry{4G Wireless Network Planning for Urban Deployment \textmd{(NIT Silchar)}}{Apr 2020}
+Designed a city-scale LTE network considering population density, coverage constraints, and traffic demand modeling. Performed link-budget analysis and optimized base-station placement for reliability and capacity efficiency.
+
+\cvsection{Relevant Coursework}
+\textit{All courses listed below were completed as part of graduate-level programs.}\\[3pt]
+\textbf{Mathematics and Optimization:} Linear Algebra; Real Analysis; Probability Theory; Random Processes; Computational Methods of Optimization; Advanced Convex Optimization; Mathematical Modeling of Statistical Signal Processing\\[3pt]
+\textbf{Signal Processing and Imaging:} Statistical Signal Processing; Detection and Estimation; Digital Image Processing; Advanced Image Processing; Information Theory and Coding\\[3pt]
+\textbf{Machine Learning and Data Analysis:} Machine Learning; Pattern Recognition and Neural Networks; Computer Vision
+
+\cvsection{Technical Skills}
+\textbf{Inverse Problems \& Optimization:} Convex optimization, proximal algorithms, ADMM, regularization, ill-posed problem stabilization, noise-aware reconstruction, nonlinear inverse problems\\
+\textbf{Programming:} Python, MATLAB, C/C++, Verilog/VHDL\\
+\textbf{Tools:} NumPy, PyTorch, Git, SPICE, HFSS, Vivado\\
+\textbf{Machine Learning \& Deep Learning:} CNN, self-supervised learning (SSL), autoencoders, GAN, diffusion models\\
+\textbf{Systems \& Hardware:} EIT hardware, FPGA data acquisition, signal conditioning\\
+\textbf{Imaging:} EIT, CT, MRI, hyperspectral imaging, Fourier-domain reconstruction, spectral methods, 3D reconstruction\\
+\textbf{Medical Imaging Setup (Working knowledge):} DICOM, PACS workflows, ITK (segmentation/registration), VTK (volume rendering, GPU)
+
+\cvsection{Awards \& Scholarships}
+Marie Sk\l{}odowska-Curie Actions (MSCA) Doctoral Fellowship, European Union \hfill \textit{2026 -- Present}\\
+MHRD Scholarship, Ministry of Education, Government of India \hfill \textit{Jan 2022 -- Dec 2024}\\
+GATE Postgraduate Scholarship \hfill \textit{Aug 2019 -- Jul 2021}
+
+\cvsection{Reviewer Activity}
+\begin{tabular}{@{}p{0.48\linewidth}p{0.48\linewidth}@{}}
+IEEE Internet of Things Journal & Journal of Autonomous Intelligence\\
+IEEE Signal Processing Letters & MLIS 2024 (Conference)\\
+IEEE Trans. on Antennas and Propagation & Scientific Reports (Nature)
+\end{tabular}
+\end{document}

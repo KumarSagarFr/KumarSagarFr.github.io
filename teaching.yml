@@ -1,0 +1,12 @@
+- role: "Signal Processing in Practice (laboratory course)"
+  place: "Indian Institute of Science (IISc), Bangalore"
+  dates: "Jan 2024 – Apr 2024"
+  points:
+    - "Taught total variation regularization and optimization-based signal recovery."
+    - "Explained proximal gradient and iterative reconstruction algorithms."
+- role: "Digital Electronics, Analog Electronics"
+  place: "NIT Silchar"
+  dates: "Jan 2021 – Apr 2021"
+  points:
+    - "Taught digital circuit fundamentals, including logic gates, flip-flops and registers."
+    - "Taught analog circuit fundamentals: types of diodes, rectifier circuit designs, and the working of BJT, MOSFET and CMOS."

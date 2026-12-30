@@ -1,0 +1,38 @@
+# Newest first. "S. Kumar" is made bold automatically.
+# type: journal or conference.
+# "rank" and "code" are optional.
+- title: "HyDeFuse: Provably Convergent Algorithms for Hyperspectral–Multispectral Image Fusion"
+  authors: "S. Kumar, V. S. Unni, K. N. Chaudhury"
+  venue: "Inverse Problems"
+  year: 2025
+  type: journal
+  rank: "Q1, impact factor 2.1"
+  paper: "https://iopscience.iop.org/article/10.1088/1361-6420/ae33e8/pdf"
+  code: "https://github.com/sagarkr1729/Contractive-Hyperspectral-Fusion"
+- title: "Dual-Circular Slotted Low-Profile Ultrawideband Textile MIMO Antenna with Ground Slot Stub for Sub-6G, ISM, and IoT Applications"
+  authors: "A. B. Dey, S. Kumar, S. Modak, S. Debnath, W. Arif"
+  venue: "Optical and Quantum Electronics"
+  year: 2024
+  type: journal
+  rank: "Q2, impact factor 4.0"
+  paper: "https://link.springer.com/content/pdf/10.1007/s11082-024-07695-8.pdf"
+- title: "Machine Learning-Assisted Microwave Probing System for Comprehensive Human Tibial Fracture Detection"
+  authors: "R. Mondal, A. B. Dey, W. Arif, S. Kumar"
+  venue: "IEEE CONECCT"
+  year: 2024
+  type: conference
+  paper: "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10677237"
+- title: "Wireless-Powered UAV-Enabled Communications Over Mixed LoS/NLoS Channels"
+  authors: "S. Kumar, D. S. Gurjar, H. H. Nguyen, W. Arif"
+  venue: "Wireless Personal Communications"
+  year: 2023
+  type: journal
+  rank: "Q2, impact factor 2.2"
+  paper: "https://link.springer.com/content/pdf/10.1007/s11277-023-10281-y.pdf"
+- title: "Elastomeric Textile Substrates for Compact, Low-Profile AMC-Based Antennas"
+  authors: "A. B. Dey, S. Kumar, W. Arif, J. Anguera"
+  venue: "IEEE Internet of Things Journal"
+  year: 2022
+  type: journal
+  rank: "Q1, impact factor 8.9"
+  paper: "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9944877"

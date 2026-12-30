@@ -1,0 +1,38 @@
+# Research areas, shown on the Research page.
+- title: "Terahertz imaging of painting layers"
+  when: "Current, CNRS, Metz"
+  summary: "Seeing the layers hidden beneath the surface of a painting, as doctoral candidate DC1 in the MSCA network UNVEIL."
+  points:
+    - "Terahertz measurements and signal processing to improve depth and lateral resolution."
+    - "Reconstruction of multilayer structures in paintings."
+    - "Funded by the European Union through the Marie Skłodowska-Curie Actions, project 101226363."
+  link: "https://unveil-dn.eu/offerings/#dc1"
+  link_text: "Project page"
+- title: "Self-supervised MRI reconstruction"
+  when: "2026, IISc"
+  summary: "Learning to reconstruct 3D MRI without fully sampled ground truth."
+  points:
+    - "Self-supervised formulations for 3D MRI, and their effect on downstream segmentation and classification."
+    - "The role of optimization and regularization in robustness and generalization."
+    - "Theory of MRI inverse problems, including blind reconstruction and model uncertainty."
+- title: "Hyperspectral image fusion"
+  when: "M.Tech (Research) thesis, IISc"
+  summary: "Combining hyperspectral and multispectral images with denoiser-driven algorithms that provably converge."
+  points:
+    - "Plug-and-play fusion algorithms, shown to be contractive for a class of linear denoisers."
+    - "Published as HyDeFuse in Inverse Problems, with public code."
+  link: "https://github.com/sagarkr1729/Contractive-Hyperspectral-Fusion"
+  link_text: "Code on GitHub"
+- title: "Electrical impedance tomography"
+  when: "2025–2026, IIT Roorkee"
+  summary: "Real-time lung monitoring from boundary voltage measurements, in an ICMR-funded project with AIIMS Rishikesh."
+  points:
+    - "End-to-end system design with multi-electrode current injection."
+    - "Finite-element forward models and regularized iterative reconstruction for the nonlinear conductivity problem."
+    - "Stability under noise and model mismatch, with calibration on experimental lung data."
+- title: "Wireless communication and antennas"
+  when: "2019–2024, NIT Silchar and collaborators"
+  summary: "Wireless-powered UAV links, and compact textile antennas for IoT."
+  points:
+    - "Performance analysis of UAV-enabled communication over mixed LoS and NLoS channels."
+    - "Low-profile textile antennas, and microwave probing for tibial fracture detection."
