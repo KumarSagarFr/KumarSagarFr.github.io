@@ -1,13 +1,11 @@
 # Newest first. "link" and "link_text" are optional.
-- role: "MSCA Doctoral Student (DC1), Terahertz Imaging of Painting Layers"
+- role: "MSCA Doctoral Student (DC1), Terahertz Imaging for multilayered object"
   place: "CNRS, Georgia Tech–CNRS, Metz, France"
   unit: "UNVEIL, Marie Skłodowska-Curie Actions Doctoral Network"
   dates: "2026 – Present"
   points:
     - "Developing terahertz measurements and signal processing to improve depth and lateral resolution."
-    - "Reconstructing the multilayer structure of paintings, including information that is invisible from the surface."
-  link: "https://unveil-dn.eu/researchers/"
-  link_text: "UNVEIL researchers"
+    - "Reconstructing the multilayer structure, including information that is invisible from the surface."
 - role: "Research Fellow, Magnetic Resonance Imaging"
   place: "Indian Institute of Science (IISc)"
   unit: "Robert Bosch Centre for Cyber-Physical Systems"
