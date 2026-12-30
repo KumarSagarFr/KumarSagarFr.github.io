@@ -1,0 +1,2 @@
+# The text under the picture on the home page.
+caption: "Drag to compare. A simulated head phantom recovered from about 8% of its Fourier samples: directly (19 dB PSNR), and with total variation regularization solved by an accelerated proximal gradient method (40 dB)."

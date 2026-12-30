@@ -1,0 +1,10 @@
+---
+layout: default
+title: "Experience"
+intro: "Research positions, industry work and education."
+---
+<section class="band"><h2>Work</h2>{% include timeline.html items=site.data.experience %}</section>
+<section class="band tint"><h2>Education</h2>{% for e in site.data.education %}
+<article class="row"><p class="when">{{ e.dates | escape }}{% if e.grade %}<br><b>{{ e.grade | escape }}</b>{% endif %}</p><div><h3>{{ e.degree | escape }}</h3><p>{{ e.place | escape }}{% if e.note %}<br><span class="soft">{{ e.note | escape }}</span>{% endif %}</p>
+<p>{% if e.project %}Project: <a href="{{ e.project_link | escape }}">{{ e.project | escape }}</a>{% endif %}{% if e.thesis %}Thesis: {% if e.thesis_link %}<a href="{{ e.thesis_link | escape }}">{{ e.thesis | escape }}</a>{% else %}{{ e.thesis | escape }}{% endif %}{% endif %}{% if e.advisor %}<br>Advisor: <a href="{{ e.advisor_link | escape }}">{{ e.advisor | escape }}</a>{% endif %}</p></div></article>{% endfor %}</section>
+<section class="band"><h2>Awards and scholarships</h2>{% for a in site.data.awards %}<div class="row"><p class="when">{{ a.dates | escape }}</p><h3>{{ a.name | escape }}</h3></div>{% endfor %}</section>

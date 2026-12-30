@@ -1,0 +1,13 @@
+---
+layout: default
+title: "Research"
+intro: "Inverse problems, optimization and learning for imaging, with earlier work in wireless communication and antennas."
+---
+<section class="band">{% for r in site.data.research %}
+<article class="row"><p class="when">{{ r.when | escape }}</p><div><h2>{{ r.title | escape }}</h2><p>{{ r.summary | escape }}</p>
+<ul>{% for t in r.points %}<li>{{ t | escape }}</li>{% endfor %}</ul>{% if r.link %}<p><a href="{{ r.link | escape }}">{{ r.link_text | escape }}</a></p>{% endif %}</div></article>{% endfor %}
+</section>
+<section class="band tint"><h2>Projects</h2><div class="two">{% for r in site.data.projects %}
+<div><h3>{{ r.title | escape }}</h3><p class="soft">{{ r.where | escape }}, {{ r.date | escape }}</p><p>{{ r.text | escape }}</p>{% if r.link %}<p><a href="{{ r.link | escape }}">{{ r.link_text | escape }}</a></p>{% endif %}</div>{% endfor %}</div>
+</section>
+<section class="band"><h2>Technical skills</h2>{% include groups.html items=site.data.skills %}</section>

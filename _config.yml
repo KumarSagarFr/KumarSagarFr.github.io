@@ -1,0 +1,5 @@
+# Site-wide settings. The text of the site lives in the _data folder.
+title: "Sagar Kumar"
+description: "Sagar Kumar is an MSCA doctoral student at CNRS in Metz, France, working on terahertz imaging of painting layers, inverse problems and computational imaging."
+url: "https://sagarkr1729.github.io"
+exclude: [README.md, cv, sagar-website.zip]

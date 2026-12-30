@@ -1,0 +1,8 @@
+---
+layout: default
+title: "Publications"
+intro: "Journal articles and conference papers, newest first."
+---
+{% assign journals = site.data.publications | where: "type", "journal" %}{% assign confs = site.data.publications | where: "type", "conference" %}
+<section class="band"><h2>Journal articles</h2><ol class="pubs">{% for b in journals %}{% include publication.html pub=b %}{% endfor %}</ol></section>
+<section class="band tint"><h2>Conference proceedings</h2><ol class="pubs">{% for b in confs %}{% include publication.html pub=b %}{% endfor %}</ol></section>

@@ -1,0 +1,6 @@
+- name: "Mathematics and optimization"
+  items: "Linear Algebra, Real Analysis, Probability Theory, Random Processes, Computational Methods of Optimization, Advanced Convex Optimization, Mathematical Modeling of Statistical Signal Processing"
+- name: "Signal processing and imaging"
+  items: "Statistical Signal Processing, Detection and Estimation, Digital Image Processing, Advanced Image Processing, Information Theory and Coding"
+- name: "Machine learning and data analysis"
+  items: "Machine Learning, Pattern Recognition and Neural Networks, Computer Vision"

@@ -1,0 +1,11 @@
+# The menu. To hide a page from the menu, delete its two lines.
+- name: "Home"
+  link: "index.html"
+- name: "Research"
+  link: "research.html"
+- name: "Publications"
+  link: "publications.html"
+- name: "Experience"
+  link: "experience.html"
+- name: "Teaching & service"
+  link: "teaching.html"

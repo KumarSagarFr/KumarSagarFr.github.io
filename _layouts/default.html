@@ -1,0 +1,34 @@
+{% assign p = site.data.profile %}<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{% if page.title %}{{ page.title | escape }} – {% endif %}{{ site.title | escape }}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<meta property="og:title" content="{% if page.title %}{{ page.title | escape }} – {% endif %}{{ site.title | escape }}">
+<meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="band">
+  <a class="brand" href="index.html">{{ p.name | escape }}</a>
+  <nav aria-label="Main">{% for n in site.data.navigation %}
+    <a href="{{ n.link }}"{% if n.link == page.path %} aria-current="page"{% endif %}>{{ n.name | escape }}</a>{% endfor %}
+  </nav>
+</header>
+<main id="main">
+{% if page.title %}<div class="band title"><h1>{{ page.title | escape }}</h1><p>{{ page.intro | escape }}</p></div>{% endif %}
+{{ content }}
+</main>
+<footer class="band">
+  <div><h2>Get in touch</h2><p><a href="mailto:{{ p.email }}">{{ p.email }}</a><br>{{ p.location | escape }}</p></div>
+  <p class="links">{% if p.cv != "" %}<a href="{{ p.cv }}">CV (PDF)</a>{% endif %}
+    {% if p.scholar != "" %}<a href="{{ p.scholar | escape }}">Google Scholar</a>{% endif %}
+    {% if p.github != "" %}<a href="{{ p.github }}">GitHub</a>{% endif %}
+    {% if p.linkedin != "" %}<a href="{{ p.linkedin }}">LinkedIn</a>{% endif %}</p>
+</footer>
+</body>
+</html>
