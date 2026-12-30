@@ -1,0 +1,4 @@
+{% for e in include.items %}<article class="row"><p class="when">{{ e.dates | escape }}</p><div>
+<h3>{{ e.role | escape }}</h3><p>{{ e.place | escape }}{% if e.unit %}<br><span class="soft">{{ e.unit | escape }}</span>{% endif %}</p>
+<ul>{% for t in e.points %}<li>{{ t | escape }}</li>{% endfor %}</ul>{% if e.link %}<p><a href="{{ e.link | escape }}">{{ e.link_text | escape }}</a></p>{% endif %}</div></article>
+{% endfor %}

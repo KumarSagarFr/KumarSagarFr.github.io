@@ -1,0 +1,8 @@
+---
+layout: default
+title: "Teaching & service"
+intro: "Courses I have taught, journals I review for, and my graduate coursework."
+---
+<section class="band"><h2>Teaching</h2>{% include timeline.html items=site.data.teaching %}</section>
+<section class="band tint"><h2>Reviewer for</h2><ul class="cols plain">{% for r in site.data.reviewing %}<li>{{ r | escape }}</li>{% endfor %}</ul></section>
+<section class="band"><h2>Graduate coursework</h2>{% include groups.html items=site.data.coursework %}</section>
